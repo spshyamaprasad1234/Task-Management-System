@@ -1,0 +1,80 @@
+@font-face {
+  font-family: poppins;
+  src: url(/assets/poppins-font/Poppins-Regular.ttf);
+}
+
+* {
+  font-family: poppins;
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+
+.form-signin .form-floating:focus-within {
+  z-index: 2;
+}
+
+.form-signin input[type="text"] {
+  margin-bottom: -1px;
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.form-signin input[type="email"] {
+  margin-bottom: -1px;
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.form-signin input[type="password"] {
+  margin-bottom: 10px;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+.form-select:focus {
+  border-color: rgb(41, 41, 41);
+  box-shadow: 0 0 0 0.25rem rgba(41, 41, 41, 0.171);
+}
+
+.form-label {
+  font-weight: bold;
+}
+
+#sidebar-toggle-btn {
+  display: none;
+}
+
+.task-card-item {
+  width: 18rem;
+  height: 10rem; /* Fixed height */
+  display: flex;
+  flex-direction: column;
+}
+
+.task-card-item .class-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+.task-card-item .class-body .btn-danger {
+   margin-top: auto;
+   align-self: flex-end;
+}
+
+@media screen and (max-width: 768px) {
+  .task-card-item {
+    width: auto;
+    height: auto; /* Revert to auto height on mobile */
+  }
+  .task-card-item .class-body {
+    overflow-y: visible; /* No scroll needed if height is auto */
+  }
+  .task-card-item .class-body .btn-danger {
+     margin-top: revert; /* Revert margin-top for mobile */
+     align-self: auto; /* Revert align-self for mobile */
+  }
+}
